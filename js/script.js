@@ -27,7 +27,8 @@
       const fig = el("figure", "foto" + (i === 1 ? " destaque" : ""));
       const img = el("img"); img.src = f.src; img.alt = f.alt || ""; img.loading = "lazy";
       fig.append(img);
-      if (f.legenda) fig.append(el("figcaption", "tag " + (f.lado === "direita" ? "dir" : "esq"), f.legenda));
+      // legenda = etiqueta ACIMA da foto; legenda2 = etiqueta ABAIXO da foto (ambas fora da imagem)
+      if (f.legenda) fig.append(el("figcaption", "tag cima " + (f.lado === "direita" ? "dir" : "esq"), f.legenda));
       if (f.legenda2) fig.append(el("figcaption", "tag baixo " + (f.lado2 === "esquerda" ? "esq" : "dir"), f.legenda2));
       $("gal-fotos").append(fig);
     });
