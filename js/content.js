@@ -38,7 +38,10 @@ const MENSAGEM_CONFIG = {
 const MENSAGENS = [
   { titulo: "O que senti vendo você pela primeira vez", 
     texto: "Na primeira vez que eu te vi, eu não fazia a menor ideia de que eu ficaria perdidamente apaixonado por você. Quem diria que o amor da minha vida apareceria tão derrepente assim" },
-  { titulo: "Quando descobri que tinha que ser você", texto: "Aquele dia no cinema, depois de te encher o saco o dia inteiro, eu ja tava perdido no brilho dos seus olhos e hipnotizado pelas ondas do seu cabelo." },
+  
+  { 
+    titulo: "Quando descobri que tinha que ser você", 
+    texto: "Aquele dia no cinema, depois de te encher o saco o dia inteiro, eu ja tava perdido no brilho dos seus olhos e hipnotizado pelas ondas do seu cabelo." },
   {
     titulo: "Seu sorriso",
     texto: "Espero nunca perder a oportunidade de ver você sorrindo. Gosto de saber que posso fazer parte dos seus momentos felizes e quero continuar encontrando motivos para arrancar esse sorriso tão bonito."
@@ -51,8 +54,19 @@ const MENSAGENS = [
   {
     titulo: "Seu abraço",
     texto: "Se eu pudesse guardar uma sensação para encontrar sempre que precisasse, seria a de estar abraçado com você. Seu abraço serve como cura de qualquer problema"
-  }   
-
+  },   
+  {
+    titulo: "Te amar me faz bem",
+    texto: "É bizarro como que um simples sorriso seu tem a capacidade de melhorar meu dia em 100%, eu posso estar no clima mais de cemitério possível, mas qualquer risadinha sua com sua cara boba me melhora na hora"  
+  },
+  {
+    titulo: "Nossa liberdade faz nosso amor ser mais bonito",
+    texto: "Acredito que um amor bonito não deveria ser uma prisão, mas um lugar onde duas pessoas escolhem permanecer, e é exatamente isso que acontece com a gente, mesmo com todos os problemas nós ainda escolhemos ficar, sempre vamos pelo caminho mais difícil que é resolver numa conversa longa e desconfortável, e continuamos nos amando. Essa é minha parte favorita da gente, ser livre pra amar sem pressão."  
+  },
+  {
+    titulo: "Te amar me ser melhor",
+    texto: "Nosso amor é diferente, você sempre consegue me empurrar pra minha melhor versão, tanto emocionalmente, fisicamente, mentalmente. Você é incrível, se um dia eu acordar, e não querer ficar 10 mil vezes mais foda pra tentar te acompanhar, saia que eu morri"  
+  }, 
 ];
 
 /* ---------- QUADRO 3 · MÚSICAS ---------- */
