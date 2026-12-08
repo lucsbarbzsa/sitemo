@@ -27,9 +27,9 @@ const GALERIA = {
 const MENSAGEM_CONFIG = {
   cantoEsquerdo: "nosso amor",
   tituloTopo: "uma mensagem para você",
-  cantoDireito: "todo dia",
-  rodapeEsquerdo: "voltar",
-  rodapeDireito: "próxima"
+  cantoDireito: "pra cada dia",
+  rodapeEsquerdo: "randomizar msgm",
+  rodapeDireito: "randomizar msgm"
   // O centro do rodapé mostra sozinho "mensagem X de Y"
 };
 
@@ -93,6 +93,15 @@ const MUSICAS = [
     link: "https://open.spotify.com/intl-pt/track/5fEB6ZmVkg63GZg9qO86jh?si=d20e5d09b2e8464a" },
   { titulo: "Me faz lembrar de nós", artista: "Drake", capa: "assets/capas/drake.jfif",
     trecho: "Nossa música, não importa o que digam, essa música é nossa desde 2023/2024",
-    link: "https://open.spotify.com/intl-pt/track/2HSmyk2qMN8WQjuGhaQgCk?si=7a5fe365d7e44dc6" }
+    link: "https://open.spotify.com/intl-pt/track/2HSmyk2qMN8WQjuGhaQgCk?si=7a5fe365d7e44dc6" },
+  { titulo: "Me faz lembrar de você", artista: "Sade", capa: "assets/capas/sade.jfif",
+    trecho: "Refrão super decração de amor ativar!!!!!",
+    link: "https://open.spotify.com/intl-pt/track/1oaaSrDJimABpOdCEbw2DJ?si=5e053a8de28d4f9a" },
+  { titulo: "Me faz lembrar de você", artista: "Matuê", capa: "assets/capas/matui.jfif",
+    trecho: "Refrão super decração de amor ativar!!!!!",
+    link: "https://open.spotify.com/intl-pt/track/2ux3Sb90r5aA74nLMls1u0?si=ad8b93a7f6624748" },
+  { titulo: "Me faz lembrar de nós", artista: "Matuê", capa: "assets/capas/matui.jfif",
+    trecho: "Essa daqui passa a vibe da gente indo pra um rolê a noite, nsei explicar o porque",
+    link: "https://open.spotify.com/intl-pt/track/2ux3Sb90r5aA74nLMls1u0?si=ad8b93a7f6624748" },
 
 ];
